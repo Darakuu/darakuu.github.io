@@ -1,1 +1,20 @@
 {{/* Reserved for page-specific uncached head injections. */}}
+{{- if .IsHome }}
+{{- $author := .Site.Params.author }}
+{{- $image := "" }}
+{{- with resources.Get $author.image }}{{ $image = .Permalink }}{{ else }}{{ $image = absURL .Site.Params.defaultSocialImage }}{{ end }}
+{{- $sameAs := slice }}
+{{- range $author.links }}{{ range $k, $v := . }}{{ $sameAs = $sameAs | append $v }}{{ end }}{{ end }}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "@id" (printf "%s#person" .Site.Home.Permalink)
+  "name" $author.name
+  "url" .Site.Home.Permalink
+  "image" $image
+  "jobTitle" $author.headline
+  "description" .Site.Params.description
+  "sameAs" $sameAs
+}}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- end }}
