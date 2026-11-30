@@ -6,7 +6,6 @@
 {{- $sameAs := slice }}
 {{- range $author.links }}{{ range $k, $v := . }}{{ $sameAs = $sameAs | append $v }}{{ end }}{{ end }}
 {{- $person := dict
-  "@context" "https://schema.org"
   "@type" "Person"
   "@id" (printf "%s#person" .Site.Home.Permalink)
   "name" $author.name
@@ -16,5 +15,13 @@
   "description" .Site.Params.description
   "sameAs" $sameAs
 }}
-<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- $profile := dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "url" .Site.Home.Permalink
+  "name" .Site.Title
+  "mainEntity" $person
+}}
+{{- with .Lastmod }}{{ if not .IsZero }}{{ $profile = merge $profile (dict "dateModified" (.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}{{ end }}
+<script type="application/ld+json">{{ $profile | jsonify | safeJS }}</script>
 {{- end }}
