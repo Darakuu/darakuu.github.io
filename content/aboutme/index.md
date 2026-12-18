@@ -6,6 +6,17 @@ draft: false
 
 <!--- custom zenmode auto-enabler: Not here, breaks gallery. --->
 
+## How I Work
+
+I am an Unreal Engine 5 C++ gameplay programmer who enjoys connecting systems with the people who use them.
+My work spans multiplayer AI, designer-facing gameplay tools, level design, and the production workflows
+that turn changes into playable builds.
+
+I like taking ownership from the first design conversation through implementation, debugging, playtest iteration,
+and final polish. I have worked fully remotely and care about clear communication across programmers,
+designers, artists, and production. Outside professional work, Source Engine modding has been my creative
+outlet for more than a decade.
+
 {{< callout icon="hashnode" iconColor="#42d232" cardColor="#11321e" textColor="#8bb5ab"  foldable="true" startFolded="false"  title="My Setup's specs (click to expand):" >}}
 <ul>
   <li> - OS: Windows 11 Pro 64-bit

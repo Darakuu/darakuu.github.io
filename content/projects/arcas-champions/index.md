@@ -72,18 +72,18 @@ That meant building behavior in a way that supported iteration by design and gam
 - behavior that stayed compatible with multiplayer and authoritative game flow
 
 A more detailed technical write-up of the custom systems I implemented is available in
-[ArcasAI - Implementation Retrospect](/projects/arcasai-implementation-retrospective/).
+[ArcasAI - Implementation Retrospective](/projects/arcasai-implementation-retrospective/).
 
 ### Gameplay systems
 
 On the gameplay side I worked in both C++ and Blueprint-oriented workflows. The practical goal was to
 keep the core logic robust in code while still allowing fast iteration on content and tuning.
 
-This kind of split mattered in this project. We had to migrate a lot of core logic that only lived in Blueprints, made
-by a previous team. This was causing technical debt in the long-term.
+This split mattered because much of the core logic inherited from a previous team lived only in Blueprints,
+which was creating long-term technical debt.
 
-During this BP to C++ migration, we built new Blueprint based APIs, interfaces and Data-Driven assets so that the game's
-designers could tweak and iterate easily upon gameplay.
+During the Blueprint-to-C++ migration, we built Blueprint-facing APIs, interfaces, and data-driven assets so
+designers could tune and extend gameplay without waiting on engineering changes.
 
 ### Level design
 
@@ -114,7 +114,7 @@ That work matters because iteration speed compounds:
 
 - repeatable build steps reduce avoidable human error,
 - automated workflows shorten the path from change to playable build,
-- a maintained Steamworks deployment flow lowers release risk,
+- a maintained Steamworks deployment flow lowers release risk.
 
 I also took on internal coordination when needed. That did not mean formal management ownership in the
 traditional sense, but it did mean staying aware of the project's state, helping align day-to-day work,

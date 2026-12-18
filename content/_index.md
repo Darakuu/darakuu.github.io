@@ -18,12 +18,18 @@ all around a swell guy
   <div class="home-open-layout__main">
   <p class="home-open-layout__label">Professional Experience</p>
     <p>
-      I am a C++ Unreal Engine 5 Gameplay Programmer, and software engineer. My current professional role is at Stormind Games, as a DevOps Engineer with a focus on UE5 systems. Previously, I worked at Bevium, where I worked on UE5 multiplayer projects.
+      I am an Unreal Engine 5 C++ Gameplay Programmer focused on multiplayer AI, gameplay systems, and designer-facing tools.
+      At Bevium, I implemented multiplayer gameplay and AI, built Blueprint-facing APIs and data-driven assets,
+      and owned level work from graybox through final polish.
     </p>
     <p>
-      Most of my work has been around AI, gameplay systems, replication, build workflows with UBT/UAT,and level design when needed. 
-      I hold a Bachelor's degree in Computer Science and I am currently
-      wrapping up a Master's degree in Computer Science, working on my thesis.
+      I currently work at Stormind Games as a DevOps Engineer on cross-platform UE5 build and release pipelines.
+      This adds production and platform depth to my gameplay foundation.
+      I hold a Master's degree in Computer Science from the University of Catania.
+    </p>
+    <p>
+      Start with my <a href="/projects/arcasai-implementation-retrospective/">multiplayer AI architecture</a>
+      or the <a href="/projects/arcas-champions/">Arcas Champions gameplay and production overview</a>.
     </p>
   </div>
   <div class="home-open-layout__side">

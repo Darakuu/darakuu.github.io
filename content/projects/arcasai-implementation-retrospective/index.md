@@ -1,5 +1,5 @@
 ---
-title: "ArcasAI - Implementation Retrospect"
+title: "ArcasAI - Implementation Retrospective"
 description: "A retrospective on the challenges, systems, and lessons behind the artificial-intelligence agents in Arcas Champions."
 summary: "A technical retrospective on building flexible, context-aware, multiplayer-ready AI with Gameplay Ability System integration in Unreal Engine 5."
 draft: false
@@ -20,13 +20,13 @@ date: 2025-10-31
 A flexible, context-aware, multiplayer-ready AI system that leverages GAS at its fullest.
 {{< /lead >}}
 
-When developing Arcas Champions, we had many requirements: AI that needed to feel human-like, use all the tools that a player could use, and also be able to be scripted for a singleplayer experience (tutorials, and eventually, campaign expansions in the future.)
+When developing Arcas Champions, we needed AI that felt human-like, used the same tools as players, and could also support scripted single-player experiences such as tutorials and possible future campaign expansions.
 
 The existing AI in Lyra did not meet any of these requirements: we scrapped everything and started from scratch, leveraging our extensive use of GAS in order to have the AI bots understand how to mimic player behavior.
 
-In addition, we have extensively used the UE5 perception system, as we had the need for custom perception AI senses, and the EQS system, which enabled us to craft complex behaviors quickly.
+We also made extensive use of UE5 AI Perception, including custom senses, and EQS to craft complex behaviors quickly.
 
-Lastly, we made extensive use of Sub-Behavior Trees. While we will not show the whole behavior tree for brevity's sake, this was very important when we had to scale the AI in complexity. Behavior trees get very deep very quickly, and a deep behavior tree is much, much more unwieldy than many, smaller and shallower trees.
+Lastly, we used Sub-Behavior Trees to keep the system manageable as the AI grew in complexity. A single deep tree quickly becomes harder to maintain than several smaller, shallower trees.
 
 ## Table of Contents
 

@@ -9,13 +9,13 @@ draft: false
 
 <div class="resume-page">
   <section class="resume-intro-card">
-    <p class="resume-kicker">Computer Scientist | Software Engineer | Game Developer</p>
+    <p class="resume-kicker">UE5 C++ Gameplay Programmer | Multiplayer AI | Designer-Facing Systems</p>
     <h2>Professional Snapshot</h2>
     <p>
-      I have spent years working across the parts of game development I enjoy most: C++ gameplay, AI,
-      multiplayer systems, level design, and, more recently, multiplatform DevOps. I am a generalist at heart,
-      with production experience that now stretches from server-authoritative Unreal Engine 5 systems to the
-      pipelines behind a PC and console release.
+      I build Unreal Engine 5 C++ multiplayer gameplay, AI, and systems that designers can tune and extend.
+      My professional work at Bevium spans GAS, Behavior Trees, EQS, networking, Blueprint-facing APIs,
+      and level design from graybox through polish. My current cross-platform UE5 build and release work
+      adds production and platform depth to that gameplay foundation.
     </p>
     <div class="resume-cta-group">
       <a class="resume-cta resume-cta-primary" href="resources/CV_ElvioSantangelo.pdf">Download CV (PDF)</a>
@@ -31,11 +31,11 @@ draft: false
     <article class="resume-highlight-item">
       <h3>Core Stack</h3>
       <p>
-        <strong>Shipping platforms: PC, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2.</strong><br>
+        <strong>Build & release platforms: PC, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2.</strong><br>
         --- <br>
         <strong>Build & DevOps:</strong> cross-platform CI/CD, Jenkins, build and release automation, UBT/UAT, cooking, packaging and publishing workflows, Git/Git LFS, Docker, Linux, Python, Bash, Batch, and command-line tooling.<br>
         --- <br>
-        <strong>Game development:</strong> Unreal Engine 5, C++, C#, Blueprints, Gameplay Ability System (GAS), AI Behavior Trees and EQS, replication, RPCs, dedicated servers, and Steamworks.
+        <strong>Game development:</strong> Unreal Engine 5, C++, C#, Blueprints, Gameplay Ability System (GAS), Gameplay Tags, Behavior Trees, EQS, AI Perception, designer-facing APIs and data assets, replication, RPCs, dedicated servers, and Steamworks.
       </p>
     </article>
     <article class="resume-highlight-item">
@@ -73,7 +73,9 @@ draft: false
 {{< timelineItem icon="code" header="Bevium - C++ Gameplay Programmer" badge="Feb 2024 - Nov 2025" subheader="Full Remote" >}}
 <ul>
     <li> Worked as a Gameplay Programmer in C++ with Unreal Engine 5, mostly on multiplayer projects.
-    <li> Implemented AI agents, gameplay systems in C++ and Blueprints, and part of the level design work for the project.
+    <li> Implemented multiplayer AI and gameplay systems in C++ and Blueprints using GAS, Gameplay Tags, Behavior Trees, EQS, and AI Perception.
+    <li> Migrated core gameplay logic from Blueprint to C++ and exposed Blueprint APIs, interfaces, and data-driven assets so designers could tune and extend features without engineering support.
+    <li> Owned level design from graybox and playtest iteration through final polish and optimization, collaborating with art and design.
     <li> Worked directly with replication, RPCs, server-authoritative code, dedicated servers, and matchmaking-related workflows.
     <li> Took on onboarding, day-to-day task coordination, and some internal project management when needed.
     <li> Built custom workflows with UBT and UAT to speed up iteration, and maintained the build pipeline on the Steamworks side.
@@ -89,10 +91,10 @@ draft: false
 {{< /timelineItem >}}
 
 
-{{< timelineItem icon="graduation-cap" header="Master's Degree in Computer Science" badge="2023 - Present" subheader="University of Catania" >}}
+{{< timelineItem icon="graduation-cap" header="Master's Degree in Computer Science" badge="2023 - 2026" subheader="University of Catania" >}}
 <ul>
-    <li> Currently pursuing my Master's degree while continuing to work professionally in Game Development.
-    <li> Expanding my background in Computer Science alongside practical experience in production code and game systems.
+    <li> Completed my Master's degree in Computer Science while working professionally in Game Development.
+    <li> Deepened my background in Computer Science alongside practical experience in production code and game systems.
 </ul>
 {{< /timelineItem >}}
 
